@@ -43,3 +43,10 @@ conda deactivate
 
 ### Singularity
 
+Installing singularity images involves just a line of code:
+
+```
+singularity pull --disable-cache docker://davidemms/orthofinder
+```
+
+You can use actual singularity images or containers from docker like above.
